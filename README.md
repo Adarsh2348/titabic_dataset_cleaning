@@ -1,4 +1,4 @@
-# Titanic Dataset – Data Cleaning and Preprocessing
+# Titanic Dataset – Data Cleaning and Pre-processing
 
 ## Objective
 To understand and implement data cleaning and preprocessing techniques using Python and the Titanic dataset.
